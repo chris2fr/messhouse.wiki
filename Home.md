@@ -1,9 +1,30 @@
 # MessHouse Sviatlana
 
-
 ## GRORE Development
 
+https://github.com/SViarbitskaya/grore-django-app
+
+https://github.com/chris2fr/grore-django-app
+
 https://grore.resdigita.com/en/
+
+Update from root: 
+
+`./upgrore.sh`
+
+To get the django project:
+
+```
+systemctl stop django
+su - django
+source /home/django/venv/bin/activate
+cd grore-django-app
+git pull
+python manage.py makemigrations
+python manage.py migrate
+exit 
+systemctl start django
+```
 
 ### settings.py
 
@@ -43,12 +64,16 @@ Accès développement:
 `ssh root@grore.resdigita.com`
 
 
+
 Les utilisateurs sont root, django et grore. 
 
 Django is installed as a system service `django` and can be checked by `systemctl status django`.
 
-Configuration du serveur:  
+Repository for the configuration du serveur:  
 https://github.com/chris2fr/messhouse
+
+Informations on configuration in the wiki:  
+https://github.com/chris2fr/messhouse/wiki
 
 Spécifications su serveur:  
 https://www.mann.fr/documents/5/doc-20240507-config-server-django-grore.pdf
@@ -115,6 +140,7 @@ https://www.youtube.com/watch?v=ZrVLL7soS1U
 > I am woman
 > I am woman
 > 
+
 
 ## Mess House Nixos Django Deployment
 
@@ -186,6 +212,11 @@ postgres=# ALTER USER grore WITH PASSWORD 'asfhsofdzz';
 
 
 ```
+
+
+
+
+
 
 
 

@@ -14,11 +14,26 @@ Restart the terminal
 
 in the same folder as `nix.shell`, run 
 
-nix-shell
+`nix-shell`
 
 then a typical python virtual environment
 
 `python -m venv venv`
+
+activate the venv
+
+`source venv/bin/activate`
+
+create and edit the .env configuration file:
+
+`cp sample.env .env` or  
+`echo 'DBPASSWORD="CHANGE_ME"' > .env`
+
+start the database from docker (if dev)  
+`docker compose up -d`  
+or provision a working database if production
+
+
 
 
 ## GRORE Development

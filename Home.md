@@ -1,5 +1,26 @@
 # MessHouse Sviatlana
 
+## New Grore Installation Strategy
+
+We use NIXPKGS and not NIXOS. To install Nixpkgs (multi-user daemon) :
+
+https://nixos.org/download/#download-nix
+
+for me this is 
+
+`sh <(curl -L https://nixos.org/nix/install) --daemon`
+
+Restart the terminal 
+
+in the same folder as `nix.shell`, run 
+
+nix-shell
+
+then a typical python virtual environment
+
+`python -m venv venv`
+
+
 ## GRORE Development
 
 https://github.com/SViarbitskaya/grore-django-app

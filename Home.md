@@ -1,5 +1,28 @@
 # MessHouse Sviatlana
 
+## Setup Continuous Integration
+
+Created .github/worflows/up.yml
+
+Needs secret GRORE_SSH_KEY
+
+![image](https://github.com/user-attachments/assets/fca5e7cb-9175-416b-a23a-f7981fa68687)
+
+![image](https://github.com/user-attachments/assets/4c9f0745-8c16-4bd0-8b47-99cbd0e4ff57)
+
+ssh-keygen -t rsa
+
+use grore_ssh instead of default name
+
+cat grore_ssh # The private key and into the repository secret
+
+![image](https://github.com/user-attachments/assets/22c8147e-1b98-4c8f-ac90-34be9c74ede2)
+
+![image](https://github.com/user-attachments/assets/dae99a19-d93c-402e-b83d-d686b57d2158)
+
+
+
+
 ## New Grore Installation Strategy
 
 We use NIXPKGS and not NIXOS. To install Nixpkgs (multi-user daemon) :
